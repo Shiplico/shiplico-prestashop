@@ -18,7 +18,7 @@ boutique continue de vendre si Shiplico est arrêté.
 ## Compatibilité
 
 Testez le module sur une copie de la boutique avant la production. Notez le résultat de chaque version dans la
-matrice de compatibilité de Shiplico (`/compatibilite`).
+matrice de compatibilité de Shiplico (`/compatibility`).
 
 Tables lues : `mondialrelay_selected_relay`, `colissimo_order` et `colissimo_pickup_point`.
 
