@@ -26,3 +26,11 @@ The tests run on PrestaShop 1.7.8, 8.2 and 9.0. They use small stand-ins for the
 ## Multistore compatibility
 
 The module has no setting, so it works the same way in each shop of a multistore. The key of the web service decides which shops Shiplico can read.
+
+## Installation
+
+1. Download `shiplico.zip` from the [last release](https://github.com/Shiplico/shiplico-prestashop/releases).
+2. Import the archive in **Modules > Module Manager > Upload a module**.
+3. Enable the web service in **Advanced Parameters > Webservice**.
+4. Create a key with the permissions of the next section.
+5. In Shiplico, click **Add a shop**, choose **PrestaShop**, then give the address of the shop and the key.
