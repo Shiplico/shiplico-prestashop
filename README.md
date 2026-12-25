@@ -64,3 +64,7 @@ To send the tracking numbers back to the shop, add **Modify (PUT)** on `order_ca
 | `shiplico_mondial_relay` | `mondialrelay_selected_relay` | Mondial Relay |
 | `shiplico_colissimo_orders` | `colissimo_order` | Colissimo |
 | `shiplico_colissimo_points` | `colissimo_pickup_point` | Colissimo |
+
+## Uninstallation
+
+Uninstall the module and delete the key. There is no data to clean in the shop. The official modules are not changed.
