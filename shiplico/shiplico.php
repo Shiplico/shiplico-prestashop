@@ -16,9 +16,9 @@ require_once __DIR__.'/classes/ShiplicoColissimoPoint.php';
 class Shiplico extends Module
 {
     private const RESOURCES = [
-        'shiplico_mondial_relay' => ['class' => 'ShiplicoMondialRelay', 'table' => 'mondialrelay_selected_relay', 'description' => 'Points of the Mondial Relay module (read only)'],
-        'shiplico_colissimo_orders' => ['class' => 'ShiplicoColissimoOrder', 'table' => 'colissimo_order', 'description' => 'Orders of the Colissimo module (read only)'],
-        'shiplico_colissimo_points' => ['class' => 'ShiplicoColissimoPoint', 'table' => 'colissimo_pickup_point', 'description' => 'Points of the Colissimo module (read only)'],
+        'shiplico_mondial_relay' => ['class' => 'ShiplicoMondialRelay', 'module' => 'mondialrelay', 'since' => '3.0.0', 'description' => 'Points of the Mondial Relay module (read only)'],
+        'shiplico_colissimo_orders' => ['class' => 'ShiplicoColissimoOrder', 'module' => 'colissimo', 'since' => '1.0.0', 'description' => 'Orders of the Colissimo module (read only)'],
+        'shiplico_colissimo_points' => ['class' => 'ShiplicoColissimoPoint', 'module' => 'colissimo', 'since' => '1.0.0', 'description' => 'Points of the Colissimo module (read only)'],
     ];
 
     public function __construct()
@@ -42,13 +42,14 @@ class Shiplico extends Module
     }
 
     /**
-     * Only the resources whose table exists: a shop can use one of the two official modules.
+     * Only the resources of an installed module: a shop can use one of the two official modules.
      */
     public function hookAddWebserviceResources($params)
     {
         $resources = [];
         foreach (self::RESOURCES as $name => $resource) {
-            if (Db::getInstance()->executeS('SHOW TABLES LIKE "'._DB_PREFIX_.$resource['table'].'"')) {
+            $module = Module::isInstalled($resource['module']) ? Module::getInstanceByName($resource['module']) : null;
+            if ($module && version_compare($module->version, $resource['since'], '>=')) {
                 $resources[$name] = [
                     'description' => $resource['description'],
                     'class' => $resource['class'],
