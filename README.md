@@ -56,3 +56,11 @@ shiplico_mondial_relay
 The three `shiplico_*` resources come from this module. They refuse every change. A resource is absent when its official module is not installed.
 
 To send the tracking numbers back to the shop, add **Modify (PUT)** on `order_carriers`.
+
+## Tables read
+
+| Resource | Table | Official module |
+|---|---|---|
+| `shiplico_mondial_relay` | `mondialrelay_selected_relay` | Mondial Relay |
+| `shiplico_colissimo_orders` | `colissimo_order` | Colissimo |
+| `shiplico_colissimo_points` | `colissimo_pickup_point` | Colissimo |
