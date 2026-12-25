@@ -11,3 +11,14 @@ Shiplico reads the orders of a shop through the web service of PrestaShop. The w
 The module writes nothing to the shop. It adds no table, no page and no script to the checkout, so the shop keeps selling if Shiplico is stopped.
 
 Without the module, Shiplico still reads the orders, but the pickup points are missing.
+
+## Compatibility
+
+| | Versions |
+|---|---|
+| PrestaShop | 1.7.8 to 9 |
+| PHP | 7.1.3 or later |
+| Mondial Relay module (`mondialrelay`) | 3.0.0 or later |
+| Colissimo module (`colissimo`) | 1.0.0 or later |
+
+The tests run on PrestaShop 1.7.8, 8.2 and 9.0. They use small stand-ins for the two official modules, with the same tables. Try the module on a copy of your shop before you install it in production.
