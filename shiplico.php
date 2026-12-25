@@ -33,7 +33,7 @@ class Shiplico extends Module
         parent::__construct();
 
         $this->displayName = 'Shiplico';
-        $this->description = 'Donne à Shiplico la lecture des points relais choisis par les acheteurs. N’écrit rien dans la boutique.';
+        $this->description = $this->l('Lets Shiplico read the pickup points that the buyers choose. Writes nothing to the shop.');
     }
 
     public function install()
