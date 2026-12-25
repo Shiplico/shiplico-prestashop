@@ -34,3 +34,25 @@ The module has no setting, so it works the same way in each shop of a multistore
 3. Enable the web service in **Advanced Parameters > Webservice**.
 4. Create a key with the permissions of the next section.
 5. In Shiplico, click **Add a shop**, choose **PrestaShop**, then give the address of the shop and the key.
+
+## Permissions of the key
+
+Tick only **View (GET)** for these resources:
+
+```text
+addresses
+carriers
+configurations
+countries
+customers
+order_carriers
+order_states
+orders
+shiplico_colissimo_orders
+shiplico_colissimo_points
+shiplico_mondial_relay
+```
+
+The three `shiplico_*` resources come from this module. They refuse every change. A resource is absent when its official module is not installed.
+
+To send the tracking numbers back to the shop, add **Modify (PUT)** on `order_carriers`.
