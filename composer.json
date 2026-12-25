@@ -1,0 +1,17 @@
+{
+    "name": "shiplico/shiplico-prestashop",
+    "description": "PrestaShop module that lets Shiplico read the pickup points of the orders",
+    "type": "prestashop-module",
+    "license": "AFL-3.0",
+    "homepage": "https://github.com/Shiplico/shiplico-prestashop",
+    "authors": [{"name": "Shiplico"}],
+    "require": {
+        "php": ">=7.1.3"
+    },
+    "autoload": {
+        "classmap": ["shiplico.php", "classes/"]
+    },
+    "config": {
+        "prepend-autoloader": false
+    }
+}
