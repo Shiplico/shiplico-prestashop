@@ -85,6 +85,18 @@ make test VERSION=8.2
 
 The test uses the last commit, not the files that are not committed yet.
 
+### Release
+
+The commits follow [Conventional Commits](https://www.conventionalcommits.org/). To publish a version, merge `main` into `stable`:
+
+```bash
+git switch stable
+git merge main
+git push
+```
+
+GitHub runs the tests, then chooses the number from the commits: `fix` changes `0.0.1`, `feat` changes `0.1.0`, and `feat!` changes `1.0.0`. It writes the changelog and creates the release.
+
 ## Reporting issues
 
 Open an [issue](https://github.com/Shiplico/shiplico-prestashop/issues) with the version of PrestaShop, the version of the official module and the answer of the web service. Remove the names and addresses of the buyers first.
