@@ -68,3 +68,19 @@ To send the tracking numbers back to the shop, add **Modify (PUT)** on `order_ca
 ## Uninstallation
 
 Uninstall the module and delete the key. There is no data to clean in the shop. The official modules are not changed.
+
+## Development
+
+Build the archive that PrestaShop imports:
+
+```bash
+make zip
+```
+
+Start a new shop with Docker, install the module in it and read the points:
+
+```bash
+make test VERSION=8.2
+```
+
+The test uses the last commit, not the files that are not committed yet.
