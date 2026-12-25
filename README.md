@@ -22,3 +22,7 @@ Without the module, Shiplico still reads the orders, but the pickup points are m
 | Colissimo module (`colissimo`) | 1.0.0 or later |
 
 The tests run on PrestaShop 1.7.8, 8.2 and 9.0. They use small stand-ins for the two official modules, with the same tables. Try the module on a copy of your shop before you install it in production.
+
+## Multistore compatibility
+
+The module has no setting, so it works the same way in each shop of a multistore. The key of the web service decides which shops Shiplico can read.
