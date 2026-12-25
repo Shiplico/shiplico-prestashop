@@ -84,3 +84,7 @@ make test VERSION=8.2
 ```
 
 The test uses the last commit, not the files that are not committed yet.
+
+## Reporting issues
+
+Open an [issue](https://github.com/Shiplico/shiplico-prestashop/issues) with the version of PrestaShop, the version of the official module and the answer of the web service. Remove the names and addresses of the buyers first.
