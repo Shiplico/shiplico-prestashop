@@ -44,8 +44,10 @@ addresses
 carriers
 configurations
 countries
+currencies
 customers
 order_carriers
+order_details
 order_states
 orders
 shiplico_colissimo_orders
@@ -54,6 +56,8 @@ shiplico_mondial_relay
 ```
 
 The three `shiplico_*` resources come from this module. They refuse every change. A resource is absent when its official module is not installed.
+
+`currencies` and `order_details` serve the customs declarations. Without them, type the articles of these orders in Shiplico.
 
 To send the tracking numbers back to the shop, add **Modify (PUT)** on `order_carriers`.
 
