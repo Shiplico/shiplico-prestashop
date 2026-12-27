@@ -3,10 +3,10 @@
     <name>shiplico</name>
     <displayName><![CDATA[Shiplico]]></displayName>
     <version><![CDATA[0.1.0]]></version>
-    <description><![CDATA[Lets Shiplico read the pickup points that the buyers choose. Writes nothing to the shop.]]></description>
+    <description><![CDATA[Shows your carriers with their prices at the checkout, and lets Shiplico read the pickup points of the orders.]]></description>
     <author><![CDATA[Shiplico]]></author>
     <tab><![CDATA[shipping_logistics]]></tab>
-    <is_configurable>0</is_configurable>
+    <is_configurable>1</is_configurable>
     <need_instance>0</need_instance>
     <limited_countries></limited_countries>
 </module>
