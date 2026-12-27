@@ -1,6 +1,6 @@
 {
     "name": "shiplico/shiplico-prestashop",
-    "description": "PrestaShop module that lets Shiplico read the pickup points of the orders",
+    "description": "PrestaShop module that shows the carriers of Shiplico at the checkout and lets Shiplico read the pickup points of the orders",
     "type": "prestashop-module",
     "license": "AFL-3.0",
     "homepage": "https://github.com/Shiplico/shiplico-prestashop",
