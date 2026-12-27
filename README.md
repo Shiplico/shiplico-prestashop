@@ -35,7 +35,7 @@ The module has one API key for all the shops of a multistore, so they show the s
 1. Download `shiplico.zip` from the [last release](https://github.com/Shiplico/shiplico-prestashop/releases).
 2. Import the archive in **Modules > Module Manager > Upload a module**.
 3. Enable the web service in **Advanced Parameters > Webservice**.
-4. Create a key with the permissions of the next section.
+4. Create a key of the web service with the [permissions below](#permissions-of-the-key-of-the-web-service).
 5. In Shiplico, click **Add a shop**, choose **PrestaShop**, then give the address of the shop and the key.
 
 ## Carriers at the checkout
