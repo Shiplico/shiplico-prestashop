@@ -5,7 +5,7 @@
  */
 class ShiplicoApi
 {
-    private const URL = 'https://api.shiplico.example';
+    private const URL = 'https://api.shiplico.com';
 
     private $key;
     private $language;
