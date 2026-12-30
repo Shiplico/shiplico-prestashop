@@ -41,7 +41,7 @@ The module has one API key for all the shops of a multistore, so they show the s
 ## Carriers at the checkout
 
 1. In Shiplico, open **Delivery modes** and create the modes: a name, a carrier, a delay, and a price for each country and weight.
-2. Open **API keys** and create a key. The API is in the plans Pro, Business and Scale.
+2. Open **API keys** and create a key. Every plan includes the API.
 3. In PrestaShop, open the configuration of the module, paste the key, then save.
 
 The module creates the carriers in **Shipping > Carriers**, for every zone, every group and every payment module. You can then change their logo, their groups and their tax rule. The name and the delay come from Shiplico, and the shop writes them again after each change. PrestaShop accepts names of at most 64 characters.
